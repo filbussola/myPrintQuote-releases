@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <!-- Sostituito da `flutter build web --base-href /myPrintQuote-releases/`. -->
+  <base href="/myPrintQuote-releases/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Preventivi delle stampe 3D: costi, prezzo al cliente e PDF.">
+  <!-- Il browser deve sempre chiedere al server la pagina nuova: dopo un
+       rilascio parte subito la versione aggiornata. -->
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <meta name="theme-color" content="#1240e0">
+
+  <!-- Mac (Safari, "Aggiungi al Dock") e iOS -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Preventivi 3D">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Preventivi stampa 3D</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html, body { margin: 0; height: 100%; background: #eef2ff; }
+    @media (prefers-color-scheme: dark) { html, body { background: #0a0d18; } }
+    #avvio { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center;
+      justify-content: center; gap: 18px; font: 500 14px system-ui, -apple-system, "Segoe UI", sans-serif; color: #556079; }
+    #avvio img { width: 72px; height: 72px; }
+    #avvio .barra { width: 140px; height: 4px; border-radius: 4px; background: rgba(18, 64, 224, .15); overflow: hidden; }
+    #avvio .barra i { display: block; width: 40%; height: 100%; background: #1240e0; border-radius: 4px;
+      animation: scorri 1.1s ease-in-out infinite; }
+    @keyframes scorri { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+  </style>
+</head>
+<body>
+  <div id="avvio" aria-label="Caricamento">
+    <img src="icons/Icon-192.png" alt="">
+    <div class="barra"><i></i></div>
+  </div>
+  <script>
+    // Toglie la schermata di caricamento quando l'app ha disegnato il primo fotogramma.
+    window.addEventListener('flutter-first-frame', function () {
+      var a = document.getElementById('avvio');
+      if (a) a.remove();
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
