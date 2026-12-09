@@ -1,1 +1,1 @@
-{"app_name":"my_print_quote","version":"0.0.3","build_number":"4","package_name":"my_print_quote","notes":"- La web app si apre di nuovo: nella 0.0.2 si fermava su \"Non riesco a collegarmi agli account\".\n- Su Windows l\u0027app si apre a schermo intero.","date":"2026-12-07"}
+{"app_name":"my_print_quote","version":"0.0.4","build_number":"5","package_name":"my_print_quote","notes":"- Su Windows l\u0027app si aggiorna da sola all\u0027apertura: scarica la versione nuova e si riapre, poi mostra le novità in un riquadro.","date":"2026-12-09"}
