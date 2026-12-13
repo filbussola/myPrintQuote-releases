@@ -138945,7 +138945,7 @@ j=A.as3(n.a)
 s=7
 return A.r(j,$async$B8)
 case 7:l=c
-if(A.boi("0.0.4",l.a)){j=n.r
+if(A.boi("0.0.5",l.a)){j=n.r
 j=j==null?null:j.a
 if(j!==l.a)n.z=null
 n.r=l
@@ -139095,7 +139095,7 @@ l=A
 s=4
 return A.r(p.a.a.C8("aggiornamenti_tentativo_avvio"),$async$zD)
 case 4:m=l.bAP(b)
-q=A.bIt(p.x.$0(),"0.0.4",n,m)?o:null
+q=A.bIt(p.x.$0(),"0.0.5",n,m)?o:null
 s=1
 break
 case 1:return A.B(q,r)}})
@@ -139144,7 +139144,7 @@ s=9
 break
 case 10:g=!1
 case 9:l=g
-case 12:switch(A.bIk(l,"0.0.4",m).a){case 0:s=14
+case 12:switch(A.bIk(l,"0.0.5",m).a){case 0:s=14
 break
 case 1:s=15
 break
@@ -139161,7 +139161,7 @@ case 15:h=$.jL()
 f=h.$ti
 e=f.c
 s=18
-return A.r(A.oz(A.hY(h,e.a(u._),e,f.y[1]),i.a,"0.0.4",t.N,t.X),$async$rB)
+return A.r(A.oz(A.hY(h,e.a(u._),e,f.y[1]),i.a,"0.0.5",t.N,t.X),$async$rB)
 case 18:q=B.ih
 s=1
 break
@@ -139172,8 +139172,8 @@ h=$.jL()
 f=h.$ti
 e=f.c
 s=20
-return A.r(A.oz(A.hY(h,e.a(u._),e,f.y[1]),i.a,"0.0.4",t.N,t.X),$async$rB)
-case 20:i=A.bKC(k,m,"0.0.4")
+return A.r(A.oz(A.hY(h,e.a(u._),e,f.y[1]),i.a,"0.0.5",t.N,t.X),$async$rB)
+case 20:i=A.bKC(k,m,"0.0.5")
 q=i
 s=1
 break
@@ -139241,7 +139241,7 @@ if(J.va(n)||p.c==null){s=1
 break}o=p.c
 o.toString
 s=4
-return A.r(A.buY(o,n,"0.0.4"),$async$Ad)
+return A.r(A.buY(o,n,"0.0.5"),$async$Ad)
 case 4:case 1:return A.B(q,r)}})
 return A.C($async$Ad,r)},
 R(a){var s,r=this
@@ -140497,7 +140497,7 @@ k.push(A.CT(A.ck(j,B.ad,B.M,B.bo,0,f),o))
 k.push(A.dt(f,f,s?10:14))
 if(d){d=A.ri(B.a0H,1)
 j=A.dk(999)
-B.e.H(k,A.c([A.d_(f,A.au("v0.0.4",f,f,f,A.aB(f,f,B.aN,f,f,f,f,f,"Inter",f,B.K,12,f,f,B.a2,f,f,!0,f,0,f,f,f,f,f,f),f,f),B.V,f,f,new A.cq(f,f,d,j,f,f,B.aw),f,f,f,B.a4C,f,f,f),B.cN],l))}d=n?"Tema chiaro":"Tema scuro"
+B.e.H(k,A.c([A.d_(f,A.au("v0.0.5",f,f,f,A.aB(f,f,B.aN,f,f,f,f,f,"Inter",f,B.K,12,f,f,B.a2,f,f,!0,f,0,f,f,f,f,f,f),f,f),B.V,f,f,new A.cq(f,f,d,j,f,f,B.aw),f,f,f,B.a4C,f,f,f),B.cN],l))}d=n?"Tema chiaro":"Tema scuro"
 l=A.dk(10)
 j=A.dk(10)
 k.push(A.CT(A.k1(B.aP,!0,l,A.mH(!1,j,!0,A.baw(A.fx(n?B.a5X:B.a5T,B.Q,f,18),38),f,!0,f,f,f,B.je,f,f,f,f,new A.aTk(a),f,f,f,f,f,f),B.V,B.je,0,f,f,f,f,f,B.dw),d))
@@ -140867,7 +140867,7 @@ case 1:r=""
 break
 default:r=m}q=this.b.a
 p=t.p
-o=A.c([A.au("Versione installata 0.0.4",m,m,m,A.aB(m,m,q.r,m,m,m,m,m,l,m,B.K,14,m,m,B.a2,m,m,!0,m,0,m,m,m,m,m,m),m,m)],p)
+o=A.c([A.au("Versione installata 0.0.5",m,m,m,A.aB(m,m,q.r,m,m,m,m,m,l,m,B.K,14,m,m,B.a2,m,m,!0,m,0,m,m,m,m,m,m),m,m)],p)
 if(r.length!==0)B.e.H(o,A.c([B.fm,A.au(r,m,m,m,A.aB(m,m,q.w,m,m,m,m,m,l,m,B.K,12,m,m,B.a_,m,1.4,!0,m,0,m,m,m,m,m,m),m,m)],p))
 o.push(B.dy)
 r=s.f

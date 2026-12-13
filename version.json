@@ -1,1 +1,1 @@
-{"app_name":"my_print_quote","version":"0.0.4","build_number":"5","package_name":"my_print_quote","notes":"- Su Windows l\u0027app si aggiorna da sola all\u0027apertura: scarica la versione nuova e si riapre, poi mostra le novità in un riquadro.","date":"2026-12-09"}
+{"app_name":"my_print_quote","version":"0.0.5","build_number":"6","package_name":"my_print_quote","notes":"- Su Windows l\u0027app non va più in errore quando si chiude o si aggiorna.","date":"2026-12-13"}
